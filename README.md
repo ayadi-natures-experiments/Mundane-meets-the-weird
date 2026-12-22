@@ -16,7 +16,7 @@ At a threshold: two worlds touch at a certain place or hour.
 Inside: the strange was in the ordinary thing all along.
 In the looking: it was always in plain sight, and you only just noticed.
 
-The ideas
+# The ideas
 
 Below the room, the page covers:
 
@@ -25,6 +25,6 @@ five moves for making this kind of work, such as "Contain it" and "Refuse to exp
 the one rule: be sincerely ordinary everywhere else, with a thumb test you can try
 how it works in illustration, textiles, built space, objects, sound and film, and print
 
-Make your own
+# Make your own
 
 Choose a medium, a move and a mood to get an idea for a piece, along with artists and works it's related to. Keep the ones you like, and the page tells you what kind of series you're building. You can copy the list out.
