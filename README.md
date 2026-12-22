@@ -1,8 +1,8 @@
-When does the mundane meet the weird?
+# When does the mundane meet the weird?
 
 This is an illustrated, playable page about how ordinary things hold strange ones, and how to use that in your own art. It starts from David Lynch and David Foster Wallace.
 
-The room
+# The room
 
 At the top is a pink living room with three settings:
 
